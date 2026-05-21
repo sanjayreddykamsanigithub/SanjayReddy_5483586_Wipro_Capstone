@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","60821","Invalid OTP","","2026-05-21","passed","2026-05-21","","","",""
+"","21206","Invalid Mobile Number","","2026-05-21","passed","2026-05-21","","","",""
+"","135990","Complete Beauty And Hygiene Checkout Flow","","2026-05-21","passed","2026-05-21","","","",""

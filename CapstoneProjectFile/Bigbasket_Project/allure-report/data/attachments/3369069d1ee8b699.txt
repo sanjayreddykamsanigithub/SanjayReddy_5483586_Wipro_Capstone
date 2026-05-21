@@ -1,0 +1,31 @@
+[32mINFO    [0m root:conftest.py:29 Browser Opened
+[32mINFO    [0m root:conftest.py:33 URL Loaded
+[32mINFO    [0m root:test_E2E.py:38 Opening BigBasket Website
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/website_opened_20260520_222000.png
+[32mINFO    [0m root:test_E2E.py:57 Clicking Login Button
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/login_popup_20260520_222004.png
+[32mINFO    [0m root:test_E2E.py:72 Entering Mobile Number
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/mobile_entered_20260520_222008.png
+[32mINFO    [0m root:test_E2E.py:89 Clicking Continue Button
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/continue_clicked_20260520_222011.png
+[32mINFO    [0m root:test_E2E.py:108 Waiting For OTP
+[32mINFO    [0m root:test_E2E.py:114 Clicking Verify Button
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/login_success_20260520_222056.png
+[32mINFO    [0m root:test_E2E.py:133 Clicking Shop By Category
+[32mINFO    [0m root:test_E2E.py:141 Clicking Beauty & Hygiene
+[32mINFO    [0m root:test_E2E.py:149 Clicking Skin Care
+[32mINFO    [0m root:test_E2E.py:157 Clicking Body Care
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/body_care_products_20260520_222129.png
+[32mINFO    [0m root:test_E2E.py:176 Opening Brands Filter
+[32mINFO    [0m root:test_E2E.py:184 Selecting Dove Checkbox
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/dove_filter_applied_20260520_222147.png
+[32mINFO    [0m root:test_E2E.py:203 Adding First Product
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/product_added_20260520_222157.png
+[32mINFO    [0m root:test_E2E.py:222 Opening Basket
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/basket_opened_20260520_222206.png
+[32mINFO    [0m root:test_E2E.py:237 Incrementing Product Quantity
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/quantity_incremented_20260520_222213.png
+[32mINFO    [0m root:test_E2E.py:256 Proceeding To Checkout
+[32mINFO    [0m root:screenshot_util.py:33 Screenshot saved at: reports/screenshots/checkout_page_20260520_222225.png
+[32mINFO    [0m root:test_E2E.py:269 Test Case Passed Successfully
+[32mINFO    [0m root:conftest.py:37 Closing Browser
