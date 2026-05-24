@@ -1,0 +1,10 @@
+2026-05-23 22:21:39,466 : INFO : Browser Opened
+2026-05-23 22:21:43,231 : INFO : BigBasket Website Opened
+2026-05-23 22:21:43,242 : INFO : Opening BigBasket Website
+2026-05-23 22:21:43,491 : INFO : Clicking Login Button
+2026-05-23 22:21:48,104 : INFO : Entering Mobile Number
+2026-05-23 22:21:51,516 : INFO : Clicking Continue Button
+2026-05-23 22:21:55,114 : INFO : Enter OTP Manually
+2026-05-23 22:21:55,115 : INFO : Waiting For OTP
+2026-05-23 22:22:15,266 : INFO : Clicking Verify Button
+2026-05-23 22:22:25,525 : INFO : Login Successful

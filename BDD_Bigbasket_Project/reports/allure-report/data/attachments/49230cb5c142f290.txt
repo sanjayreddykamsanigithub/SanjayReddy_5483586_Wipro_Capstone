@@ -1,0 +1,7 @@
+2026-05-23 22:18:46,379 : INFO : Browser Opened
+2026-05-23 22:18:50,821 : INFO : BigBasket Website Opened
+2026-05-23 22:18:50,825 : INFO : Opening BigBasket Website
+2026-05-23 22:18:51,030 : INFO : Clicking Login Button
+2026-05-23 22:18:54,761 : INFO : Entering Invalid Mobile Number
+2026-05-23 22:18:58,187 : INFO : Checking Continue Button Disabled
+2026-05-23 22:18:58,234 : INFO : Invalid Mobile Test Passed

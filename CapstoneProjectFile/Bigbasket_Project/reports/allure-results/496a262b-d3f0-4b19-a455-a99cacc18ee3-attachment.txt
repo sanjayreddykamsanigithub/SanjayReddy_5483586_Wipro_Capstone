@@ -1,0 +1,5 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/checkout_button_visible_20260524_002559.png
+[32mINFO    [0m root:test_positive.py:442 Checkout Button Visibility Test Passed
+[32mINFO    [0m root:conftest.py:41 Closing Browser

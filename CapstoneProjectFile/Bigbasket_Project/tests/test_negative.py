@@ -4,9 +4,14 @@ import allure
 from pages.loginpage import LoginPage
 from utils.csv_reader import CSVReader
 from utils.logger import LogGen
+from utils.csv_reader import CSVReader
 from utils.screenshot_util import ScreenshotUtil
 
 logger = LogGen.loggen()
+
+data = CSVReader.get_test_data(
+    "test_data.csv"
+)
 
 
 @allure.feature(
@@ -67,7 +72,9 @@ def test_invalid_mobile(driver):
 
         assert login.is_continue_button_disabled()
 
-    print("Invalid Mobile Test Passed")
+    logger.info(
+        "Invalid Mobile Test Passed"
+    )
 
 
 @allure.feature(
@@ -127,8 +134,6 @@ def test_invalid_otp(driver):
 
         login.click_continue()
 
-    print("ENTER WRONG OTP MANUALLY")
-
     with allure.step("Waiting For Wrong OTP"):
 
         time.sleep(20)
@@ -158,4 +163,6 @@ def test_invalid_otp(driver):
 
         assert login.is_user_not_logged_in()
 
-    print("Invalid OTP Test Passed")
+    logger.info(
+        "Invalid OTP Test Passed"
+    )

@@ -314,3 +314,20 @@
 2026-05-21 23:49:36,778 - INFO - Selecting Dove Checkbox
 2026-05-21 23:49:47,241 - INFO - Adding Product To Basket
 2026-05-21 23:49:57,417 - INFO - Closing Browser
+2026-05-22 11:28:55,517 - INFO - Browser Opened
+2026-05-22 11:28:59,647 - INFO - BigBasket Website Opened
+2026-05-22 11:28:59,648 - INFO - Opening BigBasket Website
+2026-05-22 11:28:59,696 - INFO - Clicking Login Button
+2026-05-22 11:29:03,317 - INFO - Entering Invalid Mobile Number
+2026-05-22 11:29:06,848 - INFO - Checking Continue Button Disabled
+2026-05-22 11:29:06,913 - INFO - Closing Browser
+2026-05-22 11:29:17,575 - INFO - Browser Opened
+2026-05-22 11:29:51,548 - INFO - BigBasket Website Opened
+2026-05-22 11:29:51,550 - INFO - Opening BigBasket Website
+2026-05-22 11:29:51,557 - INFO - Clicking Login Button
+2026-05-22 11:29:55,316 - INFO - Entering Mobile Number
+2026-05-22 11:29:58,634 - INFO - Clicking Continue Button
+2026-05-22 11:30:01,838 - INFO - Waiting For Wrong OTP
+2026-05-22 11:30:21,840 - INFO - Clicking Verify Button
+2026-05-22 11:30:31,916 - INFO - Checking User Not Logged In
+2026-05-22 11:30:42,079 - INFO - Closing Browser

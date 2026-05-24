@@ -2,11 +2,16 @@ from behave import when, then
 
 from utils.logger import LogGen
 from utils.screenshot_util import ScreenshotUtil
+from utils.csv_reader import CSVReader
 
 import time
 
 
 logger = LogGen.loggen()
+
+data = CSVReader.get_test_data(
+    "test_data.csv"
+)
 
 
 # =========================================================
@@ -39,9 +44,12 @@ def verify_continue_disabled(context):
         "Checking Continue Button Disabled"
     )
 
-    assert context.login.is_continue_button_disabled()
+    assert context.login.is_continue_button_disabled(), \
+        "Continue Button Is Enabled"
 
-    print("Invalid Mobile Test Passed")
+    logger.info(
+        "Invalid Mobile Test Passed"
+    )
 
 
 # =========================================================
@@ -51,7 +59,9 @@ def verify_continue_disabled(context):
 @when("User enters invalid OTP manually")
 def enter_invalid_otp(context):
 
-    print("ENTER WRONG OTP MANUALLY")
+    logger.info(
+        "Enter Wrong OTP Manually"
+    )
 
     logger.info(
         "Waiting For Wrong OTP"
@@ -67,11 +77,14 @@ def verify_invalid_login(context):
         "Checking User Not Logged In"
     )
 
-    assert context.login.is_user_not_logged_in()
+    assert context.login.is_user_not_logged_in(), \
+        "User Logged In With Invalid OTP"
 
     ScreenshotUtil.capture_screenshot(
         context.driver,
         "invalid_otp"
     )
 
-    print("Invalid OTP Test Passed")
+    logger.info(
+        "Invalid OTP Test Passed"
+    )

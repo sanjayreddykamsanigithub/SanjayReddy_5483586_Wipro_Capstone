@@ -30,7 +30,7 @@ def launch_website(context):
 
     assert "bigbasket" in (
         context.driver.current_url.lower()
-    )
+    ), "BigBasket Website Not Opened"
 
 
 @when("User clicks login button")
@@ -84,11 +84,18 @@ def click_continue(context):
 
     time.sleep(3)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "continue_clicked"
+    )
+
 
 @when("User enters OTP manually")
 def enter_otp(context):
 
-    print("ENTER OTP MANUALLY")
+    logger.info(
+        "Enter OTP Manually"
+    )
 
     logger.info(
         "Waiting For OTP"
@@ -108,11 +115,21 @@ def click_verify(context):
 
     time.sleep(10)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "verify_clicked"
+    )
+
 
 @then("User should login successfully")
 def verify_login(context):
 
-    assert context.login.verify_login_success()
+    assert context.login.verify_login_success(), \
+        "Login Failed"
+
+    logger.info(
+        "Login Successful"
+    )
 
     ScreenshotUtil.capture_screenshot(
         context.driver,
@@ -155,6 +172,11 @@ def open_shop_by_category(context):
 
     time.sleep(5)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "shop_by_category_opened"
+    )
+
 
 @when("User selects Beauty And Hygiene")
 def select_beauty_hygiene(context):
@@ -167,6 +189,11 @@ def select_beauty_hygiene(context):
 
     time.sleep(5)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "beauty_hygiene_selected"
+    )
+
 
 @when("User selects Skin Care")
 def select_skin_care(context):
@@ -178,6 +205,11 @@ def select_skin_care(context):
     context.home.click_skin_care()
 
     time.sleep(5)
+
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "skin_care_selected"
+    )
 
 
 @when("User selects Body Care")
@@ -208,6 +240,11 @@ def open_brand_filter(context):
 
     time.sleep(5)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "brand_filter_opened"
+    )
+
 
 @when("User selects Dove checkbox")
 def select_dove_checkbox(context):
@@ -237,15 +274,25 @@ def add_product_to_basket(context):
 
     time.sleep(8)
 
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "product_added"
+    )
+
 
 @then("Product should add successfully")
 def verify_product_added(context):
 
-    assert context.home.is_product_added()
+    assert context.home.is_product_added(), \
+        "Product Not Added"
+
+    logger.info(
+        "Product Added Successfully"
+    )
 
     ScreenshotUtil.capture_screenshot(
         context.driver,
-        "product_added"
+        "product_verified"
     )
 
 
@@ -264,12 +311,34 @@ def open_basket(context):
 
     time.sleep(5)
 
-
     ScreenshotUtil.capture_screenshot(
         context.driver,
         "basket_opened"
     )
 
+
+@then("Basket page should display successfully")
+def verify_basket_page(context):
+
+    time.sleep(5)
+
+    assert "basket" in (
+        context.driver.page_source.lower()
+    ), "Basket Page Not Opened"
+
+    logger.info(
+        "Basket Opened Successfully"
+    )
+
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "basket_verified"
+    )
+
+
+# =========================================================
+# QUANTITY FLOW
+# =========================================================
 
 @when("User increments product quantity")
 def increment_product_quantity(context):
@@ -285,6 +354,22 @@ def increment_product_quantity(context):
     ScreenshotUtil.capture_screenshot(
         context.driver,
         "quantity_incremented"
+    )
+
+
+@then("Product quantity should increment successfully")
+def verify_quantity_increment(context):
+
+    assert context.home.is_product_added(), \
+        "Product Quantity Increment Failed"
+
+    logger.info(
+        "Product Quantity Incremented Successfully"
+    )
+
+    ScreenshotUtil.capture_screenshot(
+        context.driver,
+        "quantity_verified"
     )
 
 
@@ -312,7 +397,8 @@ def proceed_to_checkout(context):
 @then("Checkout page should display")
 def verify_checkout_page(context):
 
-    assert context.home.is_checkout_page_displayed()
+    assert context.home.is_checkout_page_displayed(), \
+        "Checkout Page Not Displayed"
 
     logger.info(
         "Checkout Page Displayed Successfully"
@@ -323,6 +409,6 @@ def verify_checkout_page(context):
         "checkout_verified"
     )
 
-    print(
+    logger.info(
         "E2E Flow Executed Successfully"
     )

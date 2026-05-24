@@ -1,0 +1,9 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:test_negative.py:30 Opening BigBasket Website
+[32mINFO    [0m root:test_negative.py:42 Clicking Login Button
+[32mINFO    [0m root:test_negative.py:52 Entering Invalid Mobile Number
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/invalid_mobile_number_20260524_000439.png
+[32mINFO    [0m root:test_negative.py:69 Checking Continue Button Disabled
+[32mINFO    [0m root:test_negative.py:75 Invalid Mobile Test Passed
+[32mINFO    [0m root:conftest.py:41 Closing Browser

@@ -1,0 +1,11 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:test_negative.py:97 Opening BigBasket Website
+[32mINFO    [0m root:test_negative.py:109 Clicking Login Button
+[32mINFO    [0m root:test_negative.py:119 Entering Mobile Number
+[32mINFO    [0m root:test_negative.py:131 Clicking Continue Button
+[32mINFO    [0m root:test_negative.py:143 Clicking Verify Button
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/invalid_otp_20260524_000529.png
+[32mINFO    [0m root:test_negative.py:160 Checking User Not Logged In
+[32mINFO    [0m root:test_negative.py:166 Invalid OTP Test Passed
+[32mINFO    [0m root:conftest.py:41 Closing Browser

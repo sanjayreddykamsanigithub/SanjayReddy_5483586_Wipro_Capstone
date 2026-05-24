@@ -1,0 +1,138 @@
+2026-05-23 23:49:38,325 - INFO - Browser Opened
+2026-05-23 23:49:42,722 - INFO - URL Loaded
+2026-05-23 23:49:42,723 - INFO - Opening BigBasket Website
+2026-05-23 23:49:50,212 - INFO - Clicking Login Button
+2026-05-23 23:49:53,522 - INFO - Entering Invalid Mobile Number
+2026-05-23 23:49:56,757 - INFO - Screenshot saved at: reports/screenshots/invalid_mobile_number_20260523_234956.png
+2026-05-23 23:49:56,759 - INFO - Checking Continue Button Disabled
+2026-05-23 23:49:56,783 - INFO - Invalid Mobile Test Passed
+2026-05-23 23:49:56,784 - INFO - Closing Browser
+2026-05-23 23:50:02,354 - INFO - Browser Opened
+2026-05-23 23:50:06,374 - INFO - URL Loaded
+2026-05-23 23:50:06,375 - INFO - Opening BigBasket Website
+2026-05-23 23:50:16,545 - INFO - Clicking Login Button
+2026-05-23 23:50:19,961 - INFO - Entering Mobile Number
+2026-05-23 23:50:23,120 - INFO - Clicking Continue Button
+2026-05-23 23:50:43,355 - INFO - Clicking Verify Button
+2026-05-23 23:50:48,509 - INFO - Screenshot saved at: reports/screenshots/invalid_otp_20260523_235048.png
+2026-05-23 23:50:48,510 - INFO - Checking User Not Logged In
+2026-05-23 23:50:48,595 - INFO - Invalid OTP Test Passed
+2026-05-23 23:50:48,597 - INFO - Closing Browser
+2026-05-24 00:04:21,006 - INFO - Browser Opened
+2026-05-24 00:04:25,010 - INFO - URL Loaded
+2026-05-24 00:04:25,011 - INFO - Opening BigBasket Website
+2026-05-24 00:04:33,314 - INFO - Clicking Login Button
+2026-05-24 00:04:36,612 - INFO - Entering Invalid Mobile Number
+2026-05-24 00:04:39,857 - INFO - Screenshot saved at: reports/screenshots/invalid_mobile_number_20260524_000439.png
+2026-05-24 00:04:39,859 - INFO - Checking Continue Button Disabled
+2026-05-24 00:04:39,886 - INFO - Invalid Mobile Test Passed
+2026-05-24 00:04:39,887 - INFO - Closing Browser
+2026-05-24 00:04:45,264 - INFO - Browser Opened
+2026-05-24 00:04:49,878 - INFO - URL Loaded
+2026-05-24 00:04:49,879 - INFO - Opening BigBasket Website
+2026-05-24 00:04:57,396 - INFO - Clicking Login Button
+2026-05-24 00:05:00,769 - INFO - Entering Mobile Number
+2026-05-24 00:05:03,926 - INFO - Clicking Continue Button
+2026-05-24 00:05:24,150 - INFO - Clicking Verify Button
+2026-05-24 00:05:29,330 - INFO - Screenshot saved at: reports/screenshots/invalid_otp_20260524_000529.png
+2026-05-24 00:05:29,331 - INFO - Checking User Not Logged In
+2026-05-24 00:05:29,410 - INFO - Invalid OTP Test Passed
+2026-05-24 00:05:29,424 - INFO - Closing Browser
+2026-05-24 00:06:46,603 - INFO - Browser Opened
+2026-05-24 00:06:51,792 - INFO - URL Loaded
+2026-05-24 00:06:51,793 - INFO - Opening BigBasket Website
+2026-05-24 00:06:59,204 - INFO - Screenshot saved at: reports/screenshots/website_opened_20260524_000659.png
+2026-05-24 00:06:59,207 - INFO - Clicking Login Button
+2026-05-24 00:07:02,702 - INFO - Screenshot saved at: reports/screenshots/login_popup_20260524_000702.png
+2026-05-24 00:07:02,703 - INFO - Entering Mobile Number
+2026-05-24 00:07:05,945 - INFO - Screenshot saved at: reports/screenshots/mobile_entered_20260524_000705.png
+2026-05-24 00:07:05,946 - INFO - Clicking Continue Button
+2026-05-24 00:07:09,289 - INFO - Screenshot saved at: reports/screenshots/continue_clicked_20260524_000709.png
+2026-05-24 00:07:09,290 - INFO - Waiting For OTP
+2026-05-24 00:07:29,291 - INFO - Clicking Verify Button
+2026-05-24 00:07:54,425 - INFO - Screenshot saved at: reports/screenshots/login_success_20260524_000754.png
+2026-05-24 00:07:54,426 - INFO - Clicking Shop By Category
+2026-05-24 00:08:01,475 - INFO - Clicking Beauty & Hygiene
+2026-05-24 00:08:08,621 - INFO - Clicking Skin Care
+2026-05-24 00:08:15,699 - INFO - Clicking Body Care
+2026-05-24 00:08:27,885 - INFO - Screenshot saved at: reports/screenshots/body_care_products_20260524_000827.png
+2026-05-24 00:08:27,887 - INFO - Opening Brands Filter
+2026-05-24 00:08:34,924 - INFO - Selecting Dove Checkbox
+2026-05-24 00:08:45,345 - INFO - Screenshot saved at: reports/screenshots/dove_filter_applied_20260524_000845.png
+2026-05-24 00:08:45,347 - INFO - Adding First Product
+2026-05-24 00:08:55,562 - INFO - Screenshot saved at: reports/screenshots/product_added_20260524_000855.png
+2026-05-24 00:08:55,564 - INFO - Opening Basket
+2026-05-24 00:09:04,362 - INFO - Screenshot saved at: reports/screenshots/basket_opened_20260524_000904.png
+2026-05-24 00:09:04,363 - INFO - Incrementing Product Quantity
+2026-05-24 00:09:11,470 - INFO - Screenshot saved at: reports/screenshots/quantity_incremented_20260524_000911.png
+2026-05-24 00:09:11,471 - INFO - Proceeding To Checkout
+2026-05-24 00:09:33,917 - INFO - Screenshot saved at: reports/screenshots/FAILED_test_login_20260524_000933.png
+2026-05-24 00:09:33,918 - ERROR - Test Failed: test_login
+2026-05-24 00:09:33,921 - INFO - Closing Browser
+2026-05-24 00:15:02,023 - INFO - Browser Opened
+2026-05-24 00:15:05,973 - INFO - URL Loaded
+2026-05-24 00:15:05,977 - INFO - Opening BigBasket Website
+2026-05-24 00:15:14,298 - INFO - Screenshot saved at: reports/screenshots/website_opened_20260524_001514.png
+2026-05-24 00:15:14,300 - INFO - Clicking Login Button
+2026-05-24 00:15:17,774 - INFO - Screenshot saved at: reports/screenshots/login_popup_20260524_001517.png
+2026-05-24 00:15:17,783 - INFO - Entering Mobile Number
+2026-05-24 00:15:21,196 - INFO - Screenshot saved at: reports/screenshots/mobile_entered_20260524_001521.png
+2026-05-24 00:15:21,197 - INFO - Clicking Continue Button
+2026-05-24 00:15:24,534 - INFO - Screenshot saved at: reports/screenshots/continue_clicked_20260524_001524.png
+2026-05-24 00:15:24,536 - INFO - Waiting For OTP
+2026-05-24 00:15:44,536 - INFO - Clicking Verify Button
+2026-05-24 00:16:09,677 - INFO - Screenshot saved at: reports/screenshots/login_success_20260524_001609.png
+2026-05-24 00:16:09,678 - INFO - Clicking Shop By Category
+2026-05-24 00:16:16,723 - INFO - Clicking Beauty & Hygiene
+2026-05-24 00:16:24,407 - INFO - Clicking Skin Care
+2026-05-24 00:16:31,484 - INFO - Clicking Body Care
+2026-05-24 00:16:43,645 - INFO - Screenshot saved at: reports/screenshots/body_care_products_20260524_001643.png
+2026-05-24 00:16:43,647 - INFO - Opening Brands Filter
+2026-05-24 00:16:50,718 - INFO - Selecting Dove Checkbox
+2026-05-24 00:17:01,020 - INFO - Screenshot saved at: reports/screenshots/dove_filter_applied_20260524_001700.png
+2026-05-24 00:17:01,021 - INFO - Adding First Product
+2026-05-24 00:17:11,210 - INFO - Screenshot saved at: reports/screenshots/product_added_20260524_001711.png
+2026-05-24 00:17:11,212 - INFO - Opening Basket
+2026-05-24 00:17:19,836 - INFO - Screenshot saved at: reports/screenshots/basket_opened_20260524_001719.png
+2026-05-24 00:17:19,837 - INFO - Incrementing Product Quantity
+2026-05-24 00:17:26,931 - INFO - Screenshot saved at: reports/screenshots/quantity_incremented_20260524_001726.png
+2026-05-24 00:17:26,933 - INFO - Proceeding To Checkout
+2026-05-24 00:17:54,206 - INFO - Screenshot saved at: reports/screenshots/checkout_page_20260524_001754.png
+2026-05-24 00:17:54,207 - INFO - Products Added And Checkout Opened Successfully
+2026-05-24 00:17:54,210 - INFO - Closing Browser
+2026-05-24 00:20:10,766 - INFO - Browser Opened
+2026-05-24 00:20:14,834 - INFO - URL Loaded
+2026-05-24 00:20:14,835 - INFO - Opening BigBasket Website
+2026-05-24 00:20:22,933 - INFO - Screenshot saved at: reports/screenshots/website_opened_20260524_002022.png
+2026-05-24 00:20:22,935 - INFO - Clicking Login Button
+2026-05-24 00:20:26,409 - INFO - Screenshot saved at: reports/screenshots/login_popup_20260524_002026.png
+2026-05-24 00:20:26,410 - INFO - Entering Mobile Number
+2026-05-24 00:20:29,989 - INFO - Screenshot saved at: reports/screenshots/mobile_entered_20260524_002029.png
+2026-05-24 00:20:29,991 - INFO - Clicking Continue Button
+2026-05-24 00:20:53,029 - INFO - Clicking Verify Button
+2026-05-24 00:21:03,208 - INFO - Screenshot saved at: reports/screenshots/valid_login_20260524_002103.png
+2026-05-24 00:21:03,209 - INFO - Valid Login Test Passed
+2026-05-24 00:21:03,210 - INFO - Closing Browser
+2026-05-24 00:21:10,213 - INFO - Browser Opened
+2026-05-24 00:21:13,893 - INFO - URL Loaded
+2026-05-24 00:21:13,894 - INFO - Opening BigBasket Website
+2026-05-24 00:21:21,331 - INFO - Clicking Login Button
+2026-05-24 00:21:24,669 - INFO - Entering Mobile Number
+2026-05-24 00:21:27,980 - INFO - Clicking Continue Button
+2026-05-24 00:21:48,192 - INFO - Clicking Verify Button
+2026-05-24 00:22:20,786 - INFO - Screenshot saved at: reports/screenshots/body_care_products_20260524_002220.png
+2026-05-24 00:22:36,195 - INFO - Screenshot saved at: reports/screenshots/dove_filter_applied_20260524_002236.png
+2026-05-24 00:22:43,347 - INFO - Screenshot saved at: reports/screenshots/product_added_20260524_002243.png
+2026-05-24 00:22:51,971 - INFO - Screenshot saved at: reports/screenshots/basket_opened_20260524_002251.png
+2026-05-24 00:22:51,973 - INFO - Product Added Successfully
+2026-05-24 00:22:51,977 - INFO - Closing Browser
+2026-05-24 00:22:58,415 - INFO - Browser Opened
+2026-05-24 00:23:04,016 - INFO - URL Loaded
+2026-05-24 00:24:26,202 - INFO - Screenshot saved at: reports/screenshots/basket_page_20260524_002426.png
+2026-05-24 00:24:26,204 - INFO - Basket Page Open Test Passed
+2026-05-24 00:24:26,205 - INFO - Closing Browser
+2026-05-24 00:24:32,881 - INFO - Browser Opened
+2026-05-24 00:24:36,705 - INFO - URL Loaded
+2026-05-24 00:25:59,692 - INFO - Screenshot saved at: reports/screenshots/checkout_button_visible_20260524_002559.png
+2026-05-24 00:25:59,693 - INFO - Checkout Button Visibility Test Passed
+2026-05-24 00:25:59,695 - INFO - Closing Browser

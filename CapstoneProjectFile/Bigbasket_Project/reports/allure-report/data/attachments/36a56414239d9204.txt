@@ -1,0 +1,13 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:test_positive.py:30 Opening BigBasket Website
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/website_opened_20260524_002022.png
+[32mINFO    [0m root:test_positive.py:49 Clicking Login Button
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/login_popup_20260524_002026.png
+[32mINFO    [0m root:test_positive.py:66 Entering Mobile Number
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/mobile_entered_20260524_002029.png
+[32mINFO    [0m root:test_positive.py:85 Clicking Continue Button
+[32mINFO    [0m root:test_positive.py:99 Clicking Verify Button
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/valid_login_20260524_002103.png
+[32mINFO    [0m root:test_positive.py:116 Valid Login Test Passed
+[32mINFO    [0m root:conftest.py:41 Closing Browser

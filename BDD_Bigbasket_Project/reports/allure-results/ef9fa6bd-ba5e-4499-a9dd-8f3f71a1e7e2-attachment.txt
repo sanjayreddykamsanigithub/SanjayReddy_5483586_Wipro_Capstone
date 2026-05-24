@@ -1,0 +1,22 @@
+2026-05-23 22:15:07,095 : INFO : Browser Opened
+2026-05-23 22:15:15,291 : INFO : BigBasket Website Opened
+2026-05-23 22:15:15,292 : INFO : Opening BigBasket Website
+2026-05-23 22:15:15,488 : INFO : Clicking Login Button
+2026-05-23 22:15:19,166 : INFO : Entering Mobile Number
+2026-05-23 22:15:22,612 : INFO : Clicking Continue Button
+2026-05-23 22:15:26,076 : INFO : Enter OTP Manually
+2026-05-23 22:15:26,076 : INFO : Waiting For OTP
+2026-05-23 22:15:46,204 : INFO : Clicking Verify Button
+2026-05-23 22:15:56,463 : INFO : Login Successful
+2026-05-23 22:15:56,752 : INFO : Opening Shop By Category
+2026-05-23 22:16:04,053 : INFO : Selecting Beauty And Hygiene
+2026-05-23 22:16:11,426 : INFO : Selecting Skin Care
+2026-05-23 22:16:18,703 : INFO : Selecting Body Care
+2026-05-23 22:16:28,981 : INFO : Opening Brand Filter
+2026-05-23 22:16:36,200 : INFO : Selecting Dove Checkbox
+2026-05-23 22:16:46,600 : INFO : Adding Product To Basket
+2026-05-23 22:16:56,846 : INFO : Opening Basket
+2026-05-23 22:17:05,698 : INFO : Incrementing Product Quantity
+2026-05-23 22:17:12,945 : INFO : Proceeding To Checkout
+2026-05-23 22:17:25,203 : INFO : Checkout Page Displayed Successfully
+2026-05-23 22:17:25,286 : INFO : E2E Flow Executed Successfully

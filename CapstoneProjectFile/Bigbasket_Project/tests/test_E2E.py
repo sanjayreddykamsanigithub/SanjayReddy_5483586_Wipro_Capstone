@@ -106,8 +106,6 @@ def test_login(driver):
             "continue_clicked"
         )
 
-    print("ENTER OTP MANUALLY")
-
     with allure.step("Waiting For OTP"):
 
         logger.info(
@@ -284,9 +282,5 @@ def test_login(driver):
         )
 
     logger.info(
-        "Test Case Passed Successfully"
-    )
-
-    print(
         "Products Added And Checkout Opened Successfully"
     )

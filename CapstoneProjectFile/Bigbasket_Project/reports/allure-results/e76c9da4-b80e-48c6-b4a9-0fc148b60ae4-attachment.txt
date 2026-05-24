@@ -1,0 +1,5 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/basket_page_20260524_002426.png
+[32mINFO    [0m root:test_positive.py:357 Basket Page Open Test Passed
+[32mINFO    [0m root:conftest.py:41 Closing Browser

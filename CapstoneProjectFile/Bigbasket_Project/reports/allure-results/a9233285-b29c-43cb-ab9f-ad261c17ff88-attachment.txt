@@ -1,0 +1,13 @@
+[32mINFO    [0m root:conftest.py:33 Browser Opened
+[32mINFO    [0m root:conftest.py:37 URL Loaded
+[32mINFO    [0m root:test_positive.py:136 Opening BigBasket Website
+[32mINFO    [0m root:test_positive.py:148 Clicking Login Button
+[32mINFO    [0m root:test_positive.py:158 Entering Mobile Number
+[32mINFO    [0m root:test_positive.py:170 Clicking Continue Button
+[32mINFO    [0m root:test_positive.py:182 Clicking Verify Button
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/body_care_products_20260524_002220.png
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/dove_filter_applied_20260524_002236.png
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/product_added_20260524_002243.png
+[32mINFO    [0m root:screenshot_util.py:50 Screenshot saved at: reports/screenshots/basket_opened_20260524_002251.png
+[32mINFO    [0m root:test_positive.py:272 Product Added Successfully
+[32mINFO    [0m root:conftest.py:41 Closing Browser

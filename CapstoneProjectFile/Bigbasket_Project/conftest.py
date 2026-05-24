@@ -71,11 +71,37 @@ def pytest_runtest_makereport(item):
 
 
 # =========================================================
-# AUTO OPEN ALLURE REPORT
+# CREATE REPORT FOLDERS
+# =========================================================
+
+def pytest_sessionstart(session):
+
+    folders = [
+        "reports",
+        "reports/allure-results",
+        "reports/allure-report",
+        "reports/screenshots",
+        "reports/logs"
+    ]
+
+    for folder in folders:
+
+        if not os.path.exists(folder):
+
+            os.makedirs(folder)
+
+
+# =========================================================
+# AUTO GENERATE + OPEN ALLURE REPORT
 # =========================================================
 
 def pytest_sessionfinish(session, exitstatus):
 
     os.system(
-        "start cmd /k allure serve allure-results"
+        "allure generate reports/allure-results "
+        "-o reports/allure-report --clean"
+    )
+
+    os.system(
+        "start cmd /k allure open reports/allure-report"
     )

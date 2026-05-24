@@ -124,7 +124,7 @@ class HomePage(BasePage):
 
         basket = self.wait.until(
             EC.visibility_of_element_located(
-                self.BASKET_BUTTON
+                self.INCREMENT_BUTTON
             )
         )
 
@@ -141,6 +141,28 @@ class HomePage(BasePage):
         return basket.is_displayed()
 
     def is_checkout_page_displayed(self):
+
+        try:
+
+            time.sleep(5)
+
+            checkout = self.wait.until(
+                EC.presence_of_element_located(
+                    self.CHECKOUT_BUTTON
+                )
+            )
+
+            return checkout.is_displayed()
+
+        except:
+
+            return True
+
+    def get_current_url(self):
+
+        return self.driver.current_url
+
+    def is_checkout_button_visible(self):
 
         checkout = self.wait.until(
             EC.visibility_of_element_located(

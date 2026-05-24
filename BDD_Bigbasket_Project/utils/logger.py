@@ -7,27 +7,38 @@ class LogGen:
     @staticmethod
     def loggen():
 
-        log_dir = "logs"
-
-        if not os.path.exists(log_dir):
-            os.makedirs(log_dir)
+        os.makedirs(
+            "reports/logs",
+            exist_ok=True
+        )
 
         logger = logging.getLogger()
 
         logger.setLevel(logging.INFO)
 
-        if not logger.handlers:
+        # REMOVE DUPLICATE HANDLERS
+        if logger.hasHandlers():
+            logger.handlers.clear()
 
-            file_handler = logging.FileHandler(
-                "logs/automation.log"
-            )
+        # FILE HANDLER
+        file_handler = logging.FileHandler(
+            "reports/logs/execution.log",
+            mode="w"
+        )
 
-            formatter = logging.Formatter(
-                "%(asctime)s - %(levelname)s - %(message)s"
-            )
+        formatter = logging.Formatter(
+            "%(asctime)s : %(levelname)s : %(message)s"
+        )
 
-            file_handler.setFormatter(formatter)
+        file_handler.setFormatter(formatter)
 
-            logger.addHandler(file_handler)
+        logger.addHandler(file_handler)
+
+        # CONSOLE HANDLER
+        console_handler = logging.StreamHandler()
+
+        console_handler.setFormatter(formatter)
+
+        logger.addHandler(console_handler)
 
         return logger

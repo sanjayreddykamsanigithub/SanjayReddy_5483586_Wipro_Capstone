@@ -1,0 +1,19 @@
+2026-05-23 22:18:46,379 : INFO : Browser Opened
+2026-05-23 22:18:50,821 : INFO : BigBasket Website Opened
+2026-05-23 22:18:50,825 : INFO : Opening BigBasket Website
+2026-05-23 22:18:51,030 : INFO : Clicking Login Button
+2026-05-23 22:18:54,761 : INFO : Entering Invalid Mobile Number
+2026-05-23 22:18:58,187 : INFO : Checking Continue Button Disabled
+2026-05-23 22:18:58,234 : INFO : Invalid Mobile Test Passed
+2026-05-23 22:18:58,363 : INFO : Closing Browser
+2026-05-23 22:19:03,208 : INFO : Browser Opened
+2026-05-23 22:19:07,378 : INFO : BigBasket Website Opened
+2026-05-23 22:19:07,382 : INFO : Opening BigBasket Website
+2026-05-23 22:19:07,602 : INFO : Clicking Login Button
+2026-05-23 22:19:11,776 : INFO : Entering Mobile Number
+2026-05-23 22:19:15,258 : INFO : Clicking Continue Button
+2026-05-23 22:19:18,538 : INFO : Enter Wrong OTP Manually
+2026-05-23 22:19:18,538 : INFO : Waiting For Wrong OTP
+2026-05-23 22:19:38,691 : INFO : Clicking Verify Button
+2026-05-23 22:19:49,194 : INFO : Checking User Not Logged In
+2026-05-23 22:19:59,390 : INFO : Invalid OTP Test Passed

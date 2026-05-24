@@ -1,22 +1,17 @@
-Feature: BigBasket End To End Flow # features/e2e.feature:1
+Feature: BigBasket Negative Test Cases # features/negative.feature:1
 
-  Scenario: Complete Beauty And Hygiene Checkout Flow  # features/e2e.feature:3
-    Given User launches BigBasket website              # features/steps/e2e_steps.py:24
-    When User clicks login button                      # features/steps/e2e_steps.py:36
-    And User enters valid mobile number                # features/steps/e2e_steps.py:57
-    And User clicks continue button                    # features/steps/e2e_steps.py:76
-    And User enters OTP manually                       # features/steps/e2e_steps.py:88
-    And User clicks verify button                      # features/steps/e2e_steps.py:100
-    Then User should login successfully                # features/steps/e2e_steps.py:112
-    When User opens Shop By Category                   # features/steps/e2e_steps.py:143
-    And User selects Beauty And Hygiene                # features/steps/e2e_steps.py:159
-    And User selects Skin Care                         # features/steps/e2e_steps.py:171
-    And User selects Body Care                         # features/steps/e2e_steps.py:183
-    And User opens Brand Filter                        # features/steps/e2e_steps.py:200
-    And User selects Dove checkbox                     # features/steps/e2e_steps.py:212
-    And User adds product to basket                    # features/steps/e2e_steps.py:229
-    And User opens basket                              # features/steps/e2e_steps.py:256
-    And User increments product quantity               # features/steps/e2e_steps.py:274
-    And User proceeds to checkout                      # features/steps/e2e_steps.py:295
-    Then Checkout page should display                  # features/steps/e2e_steps.py:312
+  Scenario: Invalid Mobile Number               # features/negative.feature:3
+    Given User launches BigBasket website       # features/steps/e2e_steps.py:24
+    When User clicks login button               # features/steps/e2e_steps.py:36
+    And User enters invalid mobile number       # features/steps/negative_steps.py:16
+    Then Continue button should remain disabled # features/steps/negative_steps.py:35
+
+  Scenario: Invalid OTP                   # features/negative.feature:11
+    Given User launches BigBasket website # features/steps/e2e_steps.py:24
+    When User clicks login button         # features/steps/e2e_steps.py:36
+    And User enters valid mobile number   # features/steps/e2e_steps.py:57
+    And User clicks continue button       # features/steps/e2e_steps.py:76
+    And User enters invalid OTP manually  # features/steps/negative_steps.py:51
+    And User clicks verify button         # features/steps/e2e_steps.py:100
+    Then User should not login            # features/steps/negative_steps.py:63
 

@@ -90,8 +90,6 @@ def test_valid_login(driver):
 
         time.sleep(3)
 
-    print("ENTER OTP MANUALLY")
-
     with allure.step("Waiting For OTP"):
 
         time.sleep(20)
@@ -115,7 +113,9 @@ def test_valid_login(driver):
             "valid_login"
         )
 
-    print("Valid Login Passed")
+    logger.info(
+        "Valid Login Test Passed"
+    )
 
 
 @allure.feature(
@@ -173,8 +173,6 @@ def test_add_product(driver):
 
         login.click_continue()
 
-    print("ENTER OTP MANUALLY")
-
     with allure.step("Waiting For OTP"):
 
         time.sleep(20)
@@ -193,19 +191,11 @@ def test_add_product(driver):
 
     with allure.step("Open Shop By Category"):
 
-        logger.info(
-            "Opening Shop By Category"
-        )
-
         home.click_shop_by_category()
 
         time.sleep(3)
 
     with allure.step("Open Beauty & Hygiene"):
-
-        logger.info(
-            "Opening Beauty & Hygiene"
-        )
 
         home.click_beauty_hygiene()
 
@@ -213,19 +203,11 @@ def test_add_product(driver):
 
     with allure.step("Open Skin Care"):
 
-        logger.info(
-            "Opening Skin Care"
-        )
-
         home.click_skin_care()
 
         time.sleep(3)
 
     with allure.step("Open Body Care"):
-
-        logger.info(
-            "Opening Body Care"
-        )
 
         home.click_body_care()
 
@@ -240,19 +222,11 @@ def test_add_product(driver):
 
     with allure.step("Open Brand Filter"):
 
-        logger.info(
-            "Opening Brand Filter"
-        )
-
         home.click_brands_filter()
 
         time.sleep(3)
 
     with allure.step("Select Dove Checkbox"):
-
-        logger.info(
-            "Selecting Dove Checkbox"
-        )
 
         home.select_dove_checkbox()
 
@@ -266,10 +240,6 @@ def test_add_product(driver):
         )
 
     with allure.step("Add Product"):
-
-        logger.info(
-            "Adding Product"
-        )
 
         home.click_add_button()
 
@@ -286,10 +256,6 @@ def test_add_product(driver):
 
     with allure.step("Open Basket"):
 
-        logger.info(
-            "Opening Basket"
-        )
-
         home.click_basket()
 
         time.sleep(5)
@@ -303,6 +269,176 @@ def test_add_product(driver):
             "basket_opened"
         )
 
-    print(
+    logger.info(
         "Product Added Successfully"
+    )
+
+
+@allure.feature(
+    "BigBasket Beauty & Hygiene Positive Test"
+)
+@allure.severity(
+    allure.severity_level.CRITICAL
+)
+
+def test_basket_page_open(driver):
+
+    login = LoginPage(driver)
+
+    home = HomePage(driver)
+
+    with allure.step("Open BigBasket Website"):
+
+        login.open_bigbasket()
+
+        time.sleep(5)
+
+    with allure.step("Login To Application"):
+
+        login.click_login()
+
+        time.sleep(3)
+
+        login.enter_mobile_email(
+            data[0]["mobile_number"]
+        )
+
+        time.sleep(3)
+
+        login.click_continue()
+
+        time.sleep(20)
+
+        login.click_verify_continue()
+
+        time.sleep(10)
+
+        assert login.verify_login_success()
+
+    with allure.step("Navigate To Products"):
+
+        home.click_shop_by_category()
+
+        time.sleep(3)
+
+        home.click_beauty_hygiene()
+
+        time.sleep(3)
+
+        home.click_skin_care()
+
+        time.sleep(3)
+
+        home.click_body_care()
+
+        time.sleep(5)
+
+    with allure.step("Add Product To Basket"):
+
+        home.click_add_button()
+
+        time.sleep(5)
+
+    with allure.step("Open Basket"):
+
+        home.click_basket()
+
+        time.sleep(5)
+
+        assert home.is_basket_displayed()
+
+    with allure.step("Screenshot - Basket Page"):
+
+        ScreenshotUtil.capture_screenshot(
+            driver,
+            "basket_page"
+        )
+
+    logger.info(
+        "Basket Page Open Test Passed"
+    )
+
+
+@allure.feature(
+    "BigBasket Beauty & Hygiene Positive Test"
+)
+@allure.severity(
+    allure.severity_level.CRITICAL
+)
+
+def test_checkout_button_visible(driver):
+
+    login = LoginPage(driver)
+
+    home = HomePage(driver)
+
+    with allure.step("Open BigBasket Website"):
+
+        login.open_bigbasket()
+
+        time.sleep(5)
+
+    with allure.step("Login To Application"):
+
+        login.click_login()
+
+        time.sleep(3)
+
+        login.enter_mobile_email(
+            data[0]["mobile_number"]
+        )
+
+        time.sleep(3)
+
+        login.click_continue()
+
+        time.sleep(20)
+
+        login.click_verify_continue()
+
+        time.sleep(10)
+
+        assert login.verify_login_success()
+
+    with allure.step("Navigate To Products"):
+
+        home.click_shop_by_category()
+
+        time.sleep(3)
+
+        home.click_beauty_hygiene()
+
+        time.sleep(3)
+
+        home.click_skin_care()
+
+        time.sleep(3)
+
+        home.click_body_care()
+
+        time.sleep(5)
+
+    with allure.step("Add Product And Open Basket"):
+
+        home.click_add_button()
+
+        time.sleep(5)
+
+        home.click_basket()
+
+        time.sleep(5)
+
+    with allure.step("Verify Checkout Button Visible"):
+
+        assert home.is_checkout_button_visible()
+
+    with allure.step("Screenshot - Checkout Button"):
+
+        ScreenshotUtil.capture_screenshot(
+            driver,
+            "checkout_button_visible"
+        )
+
+    logger.info(
+        "Checkout Button Visibility Test Passed"
     )
